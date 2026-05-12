@@ -1,0 +1,85 @@
+* {
+    margin: 10px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Radley, serif;
+}
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin: 20px 20px 0 20px;
+    padding: 10px 20px;
+    background: #9b4819;
+    color: #f4f1e8;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #7a3612;
+}
+.project-section {
+    padding: 60px 0;
+    text-align: center;
+    background: #f4f1e8;
+}
+
+.project-section h2 {
+    margin-bottom: 40px;
+    color: #9b4819;
+}
+
+/* Grid */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Card */
+.project-card {
+    background: #9b4819;
+    color: #f4f1e8;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Title */
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Description */
+.project-card .desc {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Tech */
+.project-card .tech {
+    font-size: 13px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+/* Link */
+.project-link {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #f4f1e8;
+    color: #9b4819;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.project-link:hover {
+    background: #ddd;
+}

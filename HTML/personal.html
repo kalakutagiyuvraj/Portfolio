@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio UI Exact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Radley:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Radley&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../CSS/personal_style.css">
+    <style>
+        .social-icons {
+            display: flex;
+            gap: 45px;
+            font-size: 35px;
+        }
+
+        .social-icons a {
+            color: #9b4819;
+            text-decoration: none;
+            transition: color 0.3s;
+            position: relative;
+            bottom: 140px;
+        }
+
+        .social-icons a:hover {
+            color: black;
+            /* Example hover color */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h2>Personal Details</h2>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-text">
+                <h3>Hello, I am</h3>
+                <h1>Yuvraj Kalakutagi!</h1>
+                <p>I’m a passionate Full Stack Java Developer who enjoys building clean, efficient, and user-friendly
+                    web applications. I’m constantly learning and improving my skills to create impactful digital
+                    solutions and grow in the tech industry.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://github.com/kalakutagiyuvraj" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yuvraj-kalakutagi-1534323a0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                <button class="btn" id="resume_btn">Download CV</button>
+            </div>
+            <div class="hero-img">
+                <img src="../images/img1.png" alt="Yuvraj Kalakutagi">
+            </div>
+        </section>
+        <div class="circle">
+            <div class="circle-text">
+                <span>D</span><span>E</span><span>V</span><span>E</span>
+                <span>L</span><span>O</span><span>P</span><span>E</span><span>R</span>
+            </div>
+        </div>
+
+        <section class="section">
+            <h2>My Skills</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Tools & Tech Skills</h3>
+                    <ul>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>React, Node.js</li>
+                        <li>Core Java</li>
+                        <li>SQL</li>
+                        <li>Basics of PHP</li>
+                        <li>C & C++</li>
+                        <li>Git & GitHub</li>
+                        <li>VS Code / Eclipse </li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Problem Solving Skills</h3>
+                    <ul>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Logical Reasoning</li>
+                        <li>Critical Thinking</li>
+                        <li>Debugging & Troubleshooting</li>
+                        <li>Time Management</li>
+                        <li>Adaptability</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Effective Communication</li>
+                        <li>Team Collaboration</li>
+                        <li>Problem-Solving</li>
+                        <li>Adaptability</li>
+                        <li>Time Management</li>
+                        <li>Leadership</li>
+                        <li>Ownershipness</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-about" id="about">
+            <div class="about-container">
+                <div class="about-img">
+                    <img src="../images/img2.png" alt="About Me">
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>Future-focused developer aiming to build high-performance and scalable software systems.</p>
+                    <ul>
+                        <li><strong>Name:</strong> Yuvraj Kalakutagi</li>
+                        <li><strong>Email:</strong> yuvraj.kalakutagi@example.com</li>
+                        <li><strong>Location:</strong> Pune, Maharashtra, India</li>
+                        <li><strong>Phone:</strong> +91 12345 67890</li>
+                        <li><strong>SSC (10<sup>th</sup>):</strong> Dr. Kalmadi Shamrao High School - 85%</li>
+                        <li><strong>HSC (12<sup>th</sup>):</strong> Kaveri College of Arts, Science and Commerce - 76%</li>
+                        <li><strong>Degree:</strong> Modern College (BCA) - Yet to be declared</li>
+                        <li><strong>Availability:</strong> Open for opportunities</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <h2>Contact Me</h2>
+            <input type="text" placeholder="Enter your name">
+            <input type="email" placeholder="Enter your email">
+            <textarea rows="5" placeholder="Please leave a message here"></textarea>
+            <button class="btn" id="contact_btn">Send Message</button>
+        </section>
+
+    </div>
+</body>
+</html>
