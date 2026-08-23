@@ -5,7 +5,7 @@ function About() {
     <section className="about">
       <div className="about-image">
         <img
-          src="../../public/images/profile.png"
+          src="/images/profile.png"
           alt="About me"
           loading="lazy"
         />
